@@ -1,0 +1,2 @@
+# The Processor
+The processor in the simulator is designed to accept fixed 16-bit instructions with only the load and store instructions allowed to access memory; a Load/Store RISC architecture. It's designed with 16 bits of memory, leading to values up to 0xFFFF. The memory in the simulator does not act as a true processor memory, as it doesn't hold a OS kernel or a
